@@ -84,7 +84,7 @@ const SITE_DATA = {
         en: "REST API built with Laravel to centralize and track my job applications during my job search."
       },
       tags: ["Laravel", "PHP"],
-      link: { url: "https://github.com/ndorekia94/suivi-candidatures-api", label: { fr: "Code sur GitHub", en: "Code on GitHub" } }
+      link: { url: "https://github.com/kndomoutsinga/suivi-candidatures-api", label: { fr: "Code sur GitHub", en: "Code on GitHub" } }
     },
     {
       name: "Cabalou.net",
@@ -165,8 +165,12 @@ const SITE_DATA = {
           en: "4-month internship converted into a permanent position, held for over 4 years with growing autonomy."
         },
         {
-          fr: "Conception et développement full-stack de bout en bout (PHP/Laravel, JavaScript, MySQL/PostgreSQL) d'une application de génération et d'édition des documents de la Circulation Aérienne, du recueil des besoins à la mise en production.",
-          en: "End-to-end full-stack design and development (PHP/Laravel, JavaScript, MySQL/PostgreSQL) of an application for generating and editing Air Traffic Control documents, from requirements gathering through to production."
+          fr: "Conception et développement full-stack de bout en bout (PHP/Symfony, JavaScript, MySQL/PostgreSQL) d'une application de gestion des demandes et autorisations de circulation aérienne (10 types de documents, 13 types d'autorisations), avec deux interfaces distinctes (ANAC, demandeur externe), du recueil des besoins à la mise en production.",
+          en: "End-to-end full-stack design and development (PHP/Symfony, JavaScript, MySQL/PostgreSQL) of an application for managing air traffic authorization requests (10 document types, 13 authorization types), with two distinct interfaces (ANAC, external applicant), from requirements gathering through to production."
+        },
+        {
+          fr: "Plateforme connue en interne sous le nom ADNA (puis e-ADNA pour sa version ouverte aux opérateurs externes), conçue avec la méthode MERISE et une architecture trois-tiers ; les opérateurs aériens (Royal Air Maroc, Air France, Afrijet, etc.) y soumettent directement leurs demandes d'autorisation de survol, atterrissage ou affrètement, sans ressaisie manuelle côté ANAC.",
+          en: "Platform known internally as ADNA (later e-ADNA for the version opened to external operators), designed using the MERISE method and a three-tier architecture; airline operators (Royal Air Maroc, Air France, Afrijet, and others) submit their overflight, landing, or charter authorization requests directly through it, removing manual re-entry on the ANAC side."
         },
         {
           fr: "Pilotage du projet au quotidien : planification, reporting régulier auprès du responsable, priorisation des évolutions et amélioration continue à partir des retours des équipes.",
@@ -237,7 +241,7 @@ const SITE_DATA = {
   contact: {
     email: "ndokapris@gmail.com",
     linkedin: "https://www.linkedin.com/in/kaprisky-r%C3%A9kia-ndo-moutsinga-b481ba175/",
-    github: "https://github.com/ndorekia94/suivi-candidatures-api"
+    github: "https://github.com/kndomoutsinga"
   }
 };
 
