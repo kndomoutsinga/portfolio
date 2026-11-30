@@ -296,3 +296,38 @@ function renderProfilParagraphs(paragraphs, container) {
     container.appendChild(p);
   });
 }
+
+function renderDomaines(domaines, lang, container) {
+  if (!container) return;
+  container.innerHTML = "";
+  domaines.forEach(dom => {
+    const article = document.createElement("article");
+    article.className = "domaine-card";
+
+    const icon = document.createElement("span");
+    icon.className = "domaine-card__icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = dom.icon;
+    article.appendChild(icon);
+
+    const h3 = document.createElement("h3");
+    h3.textContent = pick(dom.title, lang);
+    article.appendChild(h3);
+
+    const summary = document.createElement("p");
+    summary.className = "domaine-card__summary";
+    summary.textContent = pick(dom.summary, lang);
+    article.appendChild(summary);
+
+    const ul = document.createElement("ul");
+    ul.className = "domaine-card__points";
+    dom.points.forEach(point => {
+      const li = document.createElement("li");
+      li.textContent = pick(point, lang);
+      ul.appendChild(li);
+    });
+    article.appendChild(ul);
+
+    container.appendChild(article);
+  });
+}

@@ -33,6 +33,7 @@ document.addEventListener("DOMContentLoaded", function () {
     renderCodeWindow(currentLang, document.getElementById("code-window-code"));
     renderStats(SITE_DATA.stats, currentLang, document.getElementById("stats-strip"));
     renderRoles(SITE_DATA.roles, currentLang, document.getElementById("roles"));
+    renderDomaines(SITE_DATA.domaines, currentLang, document.getElementById("domaines-grid"));
     renderToolkit(SITE_DATA.toolkit, currentLang, document.getElementById("toolkit-grid"));
     renderProjects(SITE_DATA.projects, currentLang, document.getElementById("projects"));
     renderTimeline(SITE_DATA.experience, currentLang, document.getElementById("timeline"));

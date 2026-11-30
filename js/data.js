@@ -4,15 +4,72 @@ const SITE_DATA = {
 
   roles: [
     { fr: "Développeuse Full Stack", en: "Full Stack Developer" },
+    { fr: "Technicienne Support IT", en: "IT Support Technician" },
     { fr: "Testeuse QA", en: "QA Tester" },
-    { fr: "Chef de Projet", en: "Project Manager" }
+    { fr: "Cheffe de Projet", en: "Project Manager" }
   ],
 
   stats: [
     { value: "4+", label: { fr: "ans d'expérience pro", en: "years of experience" } },
-    { value: "3", label: { fr: "métiers : Dev · QA · Chef de projet", en: "roles: Dev · QA · PM" } },
+    { value: "4", label: { fr: "métiers complémentaires", en: "complementary roles" } },
     { value: "40+", label: { fr: "technologies pratiquées", en: "technologies used" } },
     { value: "2", label: { fr: "pays : France & Gabon", en: "countries: France & Gabon" } }
+  ],
+
+  // les 4 métiers, avec ce que je fais concrètement dans chacun
+  domaines: [
+    {
+      icon: "</>",
+      title: { fr: "Développement", en: "Development" },
+      summary: {
+        fr: "Des applications web métier, du besoin à la mise en production.",
+        en: "Business web applications, from requirements to production."
+      },
+      points: [
+        { fr: "Back-end : PHP, Symfony, Laravel, Java", en: "Back-end: PHP, Symfony, Laravel, Java" },
+        { fr: "Front-end : React, Next.js, Vue.js", en: "Front-end: React, Next.js, Vue.js" },
+        { fr: "En production : ADNA, HopColis, Cabalou.net", en: "In production: ADNA, HopColis, Cabalou.net" }
+      ]
+    },
+    {
+      icon: "IT",
+      title: { fr: "Support IT", en: "IT Support" },
+      summary: {
+        fr: "Un poste et un utilisateur prêts à travailler, et qui le restent.",
+        en: "A workstation and a user ready to work, and staying that way."
+      },
+      points: [
+        { fr: "Installation de postes et création des comptes", en: "Workstation setup and account creation" },
+        { fr: "Microsoft 365 et antivirus", en: "Microsoft 365 and antivirus" },
+        { fr: "Assistance aux utilisateurs et suivi des demandes", en: "User assistance and request tracking" }
+      ]
+    },
+    {
+      icon: "QA",
+      title: { fr: "Tests & qualité", en: "Testing & QA" },
+      summary: {
+        fr: "Vérifier avant la mise en production, avec des cas de test écrits.",
+        en: "Verifying before go-live, with written test cases."
+      },
+      points: [
+        { fr: "Plans et cas de test avec Jira Xray", en: "Test plans and test cases with Jira Xray" },
+        { fr: "Tests d'API avec Postman", en: "API testing with Postman" },
+        { fr: "Recette fonctionnelle avant mise en ligne", en: "Functional acceptance testing before go-live" }
+      ]
+    },
+    {
+      icon: "PM",
+      title: { fr: "Gestion de projet", en: "Project management" },
+      summary: {
+        fr: "Cadrer, planifier et tenir les délais, en agile comme en classique.",
+        en: "Scoping, planning and meeting deadlines, in agile and traditional projects."
+      },
+      points: [
+        { fr: "Pilotage d'un projet applicatif à l'ANAC", en: "Managing an application project at ANAC" },
+        { fr: "Scrum en feature team chez Bouygues Telecom", en: "Scrum in a feature team at Bouygues Telecom" },
+        { fr: "Badges PMI : prédictif et agile", en: "PMI badges: predictive and agile" }
+      ]
+    }
   ],
 
   toolkit: [
@@ -30,23 +87,23 @@ const SITE_DATA = {
     },
     {
       title: { fr: "Outils & méthodes", en: "Tools & methods" },
-      tags: ["Git / GitLab", "Gitflow", "CI/CD", "DevOps", "Docker", "Postman", "Jira Xray", "Confluence", "Scrum", "Power BI (notions)", "JUnit (notions)"]
+      tags: ["Git / GitLab", "Gitflow", "CI/CD", "DevOps", "Docker", "Confluence", "Scrum", "Power BI (notions)"]
     },
     {
-      title: { fr: "Design & UI/UX", en: "Design & UI/UX" },
-      tags: ["Figma", "Photoshop", "Illustrator"]
+      title: { fr: "Support IT & postes de travail", en: "IT support & workstations" },
+      tags: ["Microsoft 365", "Installation de postes", "Comptes utilisateurs", "Antivirus", "Gestion de parc", "Ticketing", "Windows", "Linux (Ubuntu)", "PowerShell (notions)"]
     },
     {
-      title: { fr: "Modélisation", en: "Modeling" },
-      tags: ["UML", "Merise"]
+      title: { fr: "Tests & qualité", en: "Testing & quality" },
+      tags: ["Jira Xray", "Postman", "Plans de test", "Recette fonctionnelle", "JUnit (notions)"]
     },
     {
-      title: { fr: "Éditeurs & IDE", en: "Editors & IDEs" },
-      tags: ["PyCharm", "PhpStorm", "VS Code", "Visual Studio", "Eclipse"]
+      title: { fr: "Design & modélisation", en: "Design & modeling" },
+      tags: ["Figma", "Photoshop", "Illustrator", "UML", "Merise"]
     },
     {
-      title: { fr: "Environnements & systèmes", en: "Environments & systems" },
-      tags: ["WAMP", "XAMPP", "Linux (Ubuntu)", "PowerShell (notions)"]
+      title: { fr: "Environnements & éditeurs", en: "Environments & editors" },
+      tags: ["VS Code", "PhpStorm", "PyCharm", "Visual Studio", "Eclipse", "WAMP", "XAMPP"]
     },
     {
       title: { fr: "Bureautique & gestion de projet", en: "Office & PM tools" },
@@ -123,20 +180,20 @@ const SITE_DATA = {
       org: "Bouygues Telecom, Meudon",
       bullets: [
         {
-          fr: "Développement back-end (Java/Spring Boot, PHP/Symfony) et front-end (Vue.js) exposé via API REST, pour des applications métiers B2B au sein d'une feature team.",
-          en: "Back-end (Java/Spring Boot, PHP/Symfony) and front-end (Vue.js) development exposed via REST API, for B2B business applications within a feature team."
+          fr: "Développement back-end (Java/Spring Boot, PHP/Symfony) et front-end (Vue.js) exposé via API REST, pour des applications métiers B2B en feature team.",
+          en: "Back-end (Java/Spring Boot, PHP/Symfony) and front-end (Vue.js) development exposed via REST API, for B2B business applications in a feature team."
         },
         {
-          fr: "Participation aux choix techniques et à l'architecture applicative, en coordination avec les équipes Produit et Développement : priorisation des besoins, arbitrages et respect des délais de sprint.",
-          en: "Involved in technical decisions and application architecture, coordinating with the Product and Development teams: prioritizing needs, making trade-offs and keeping to sprint deadlines."
+          fr: "Participation aux choix techniques avec les équipes Produit et Développement : priorisation, arbitrages et respect des délais de sprint.",
+          en: "Involved in technical decisions with the Product and Development teams: prioritization, trade-offs and keeping to sprint deadlines."
         },
         {
-          fr: "Suivi de sprint de bout en bout au sein d'une équipe Scrum : cérémonies agiles (dailies, revues), reporting d'avancement régulier et documentation technique partagée avec l'équipe.",
-          en: "End-to-end sprint tracking within a Scrum team: agile ceremonies (daily stand-ups, reviews), regular progress reporting and technical documentation shared with the team."
+          fr: "Équipe Scrum : dailies, revues, reporting d'avancement et documentation technique partagée.",
+          en: "Scrum team: daily stand-ups, reviews, progress reporting and shared technical documentation."
         },
         {
-          fr: "Tests et vérification des livrables avec Postman ; gestion de version Git/GitLab (Gitflow), intégration continue (CI/CD) et conteneurisation via Docker.",
-          en: "Testing and verification of deliverables with Postman; version control with Git/GitLab (Gitflow), continuous integration (CI/CD) and containerization with Docker."
+          fr: "Tests des livrables avec Postman, Git/GitLab (Gitflow), CI/CD et Docker.",
+          en: "Deliverable testing with Postman, Git/GitLab (Gitflow), CI/CD and Docker."
         }
       ]
     },
@@ -150,7 +207,7 @@ const SITE_DATA = {
           en: "Design and development of the Kodamer e-commerce site on WordPress (themes, Elementor), from requirements framing through to launch."
         },
         {
-          fr: "Recette fonctionnelle et optimisation des performances avant mise en production.",
+          fr: "Recette fonctionnelle et optimisation des performances avant la mise en production.",
           en: "Functional testing and performance optimization before going live."
         }
       ]
@@ -161,24 +218,28 @@ const SITE_DATA = {
       org: "ANAC (Agence Nationale de l'Aviation Civile), Gabon",
       bullets: [
         {
-          fr: "Stage de 4 mois transformé en CDI, poste occupé sur plus de 4 ans avec une autonomie croissante.",
+          fr: "Stage de 4 mois transformé en CDI : poste occupé pendant plus de 4 ans, avec une autonomie croissante.",
           en: "4-month internship converted into a permanent position, held for over 4 years with growing autonomy."
         },
         {
-          fr: "Conception et développement full-stack de bout en bout (PHP/Symfony, JavaScript, MySQL/PostgreSQL) d'une application de gestion des demandes et autorisations de circulation aérienne (10 types de documents, 13 types d'autorisations), avec deux interfaces distinctes (ANAC, demandeur externe), du recueil des besoins à la mise en production.",
-          en: "End-to-end full-stack design and development (PHP/Symfony, JavaScript, MySQL/PostgreSQL) of an application for managing air traffic authorization requests (10 document types, 13 authorization types), with two distinct interfaces (ANAC, external applicant), from requirements gathering through to production."
+          fr: "Conception et développement de bout en bout de la plateforme ADNA (puis e-ADNA, ouverte aux opérateurs externes) : gestion des demandes et autorisations de circulation aérienne, en PHP/Symfony, JavaScript et MySQL/PostgreSQL.",
+          en: "End-to-end design and development of the ADNA platform (later e-ADNA, opened to external operators): management of air traffic requests and authorizations, in PHP/Symfony, JavaScript and MySQL/PostgreSQL."
         },
         {
-          fr: "Plateforme connue en interne sous le nom ADNA (puis e-ADNA pour sa version ouverte aux opérateurs externes), conçue avec la méthode MERISE et une architecture trois-tiers ; les opérateurs aériens (Royal Air Maroc, Air France, Afrijet, etc.) y soumettent directement leurs demandes d'autorisation de survol, atterrissage ou affrètement, sans ressaisie manuelle côté ANAC.",
-          en: "Platform known internally as ADNA (later e-ADNA for the version opened to external operators), designed using the MERISE method and a three-tier architecture; airline operators (Royal Air Maroc, Air France, Afrijet, and others) submit their overflight, landing, or charter authorization requests directly through it, removing manual re-entry on the ANAC side."
+          fr: "10 types de documents, 13 types d'autorisations, deux interfaces, méthode MERISE et architecture trois-tiers. Les opérateurs aériens (Royal Air Maroc, Air France, Afrijet, etc.) déposent leurs demandes directement, sans ressaisie côté ANAC.",
+          en: "10 document types, 13 authorization types, two interfaces, MERISE method and three-tier architecture. Airline operators (Royal Air Maroc, Air France, Afrijet, and others) submit their requests directly, with no manual re-entry on the ANAC side."
         },
         {
-          fr: "Pilotage du projet au quotidien : planification, reporting régulier auprès du responsable, priorisation des évolutions et amélioration continue à partir des retours des équipes.",
-          en: "Day-to-day project management: planning, regular reporting to the manager, prioritizing enhancements and continuous improvement based on team feedback."
+          fr: "Pilotage du projet au quotidien : planification, reporting auprès du responsable, priorisation des évolutions.",
+          en: "Day-to-day project management: planning, reporting to the manager, prioritizing enhancements."
         },
         {
-          fr: "Maintenance évolutive et corrective en condition opérationnelle : diagnostic, correction d'anomalies, documentation technique et fonctionnelle.",
-          en: "Ongoing maintenance and bug fixing in a live operational environment: diagnostics, bug fixes, technical and functional documentation."
+          fr: "Support aux utilisateurs internes : installation et paramétrage de postes, comptes, antivirus, Microsoft 365, suivi du parc et des demandes.",
+          en: "Support for internal users: workstation setup, accounts, antivirus, Microsoft 365, tracking of the device fleet and requests."
+        },
+        {
+          fr: "Maintenance corrective et évolutive en production, avec documentation technique et fonctionnelle.",
+          en: "Corrective and ongoing maintenance in production, with technical and functional documentation."
         }
       ]
     },
@@ -188,7 +249,7 @@ const SITE_DATA = {
       org: "CFAO Technology & Energy, Gabon",
       bullets: [
         {
-          fr: "Recueil des besoins et entretiens utilisateurs, puis rédaction du cahier des charges pour une solution de gestion et de suivi des chèques fournisseurs.",
+          fr: "Recueil des besoins et entretiens avec les utilisateurs, puis rédaction du cahier des charges d'une solution de gestion et de suivi des chèques fournisseurs.",
           en: "Requirements gathering and user interviews, followed by writing the specifications for a supplier check management and tracking solution."
         },
         {
@@ -248,56 +309,54 @@ const SITE_DATA = {
 // tous les textes fixes de la page (nav, hero, titres de section...)
 const UI_TEXT = {
   fr: {
-    nav: { profil: "Profil", competences: "Compétences", projets: "Projets", experience: "Expérience", contact: "Contact" },
+    nav: { profil: "Profil", domaines: "Métiers", competences: "Compétences", projets: "Projets", experience: "Expérience", contact: "Contact" },
     hero: {
-      eyebrow: "Développement · Qualité logicielle · Gestion de projet",
-      lede: "PHP/Symfony, Laravel, React et Java/Spring Boot au quotidien, avec un vrai passage par les tests logiciels et la gestion de projet pendant mon Master 2. Un profil qui touche à plusieurs métiers de la même chaîne, pas un généraliste au rabais.",
+      eyebrow: "Développement · Support IT · Tests · Gestion de projet",
+      lede: "Développeuse full stack, avec une vraie pratique du support aux utilisateurs, du test et de la gestion de projet. Quatre métiers de la même chaîne, du poste de travail à la mise en production.",
       pillLocation: "France · mobile partout",
       pillStatus: "Ouverte à un poste en CDI",
       btnEmail: "Écrire un email",
       btnLinkedin: "Profil LinkedIn",
       btnGithub: "Code sur GitHub"
     },
-    headings: { profil: "Profil", competences: "Boîte à outils", projets: "Projets", experience: "Expérience", formation: "Formation", badges: "Badges & certifications", extras: "Au-delà du code", contact: "Contact" },
+    headings: { profil: "Profil", domaines: "Quatre métiers, une même chaîne", competences: "Boîte à outils", projets: "Projets", experience: "Expérience", formation: "Formation", badges: "Badges & certifications", extras: "Au-delà du code", contact: "Contact" },
     profilParagraphs: [
-      "Diplômée d'un Master 2 Conception et Développement de Solutions Informatiques (Insta Paris) après une Licence professionnelle Analyste Programmeur à l'IAI au Gabon, j'ai construit mon parcours des deux côtés du développement : le code, et tout ce qui l'entoure, du test à la mise en production en passant par les spécifications.",
-      "Au Gabon, j'ai occupé plusieurs postes en développement et en systèmes/réseaux (CFAO Technology & Energy, Cyberschool Entrepreneuriat, Gabonaise de Chimie), avant plus de 4 ans comme développeuse à l'Agence Nationale de l'Aviation Civile. Je suis ensuite venue en France pour mon Master 2, avec un stage chez Cesare Paris puis une alternance chez Bouygues Telecom.",
-      "Le Master 2 m'a aussi formée à la gestion de projet et au test logiciel : je candidate donc aussi bien sur des postes de développement que de Testeuse QA ou de Chargée de Projet, trois façons différentes de tenir la même chaîne de production.",
-      "En dehors des missions, je continue à apprendre en marchant : HopColis, la plateforme de crowdshipping que j'ai co-fondée pour le Gabon et la Côte d'Ivoire, reste mon terrain d'expérimentation pour tester de nouvelles technos en conditions réelles."
+      "Diplômée d'un Master 2 en conception et développement de solutions informatiques (Insta Paris), après une licence professionnelle d'analyste programmeur à l'IAI, au Gabon.",
+      "Au Gabon, j'ai travaillé en développement et en systèmes et réseaux (CFAO Technology & Energy, Cyberschool Entrepreneuriat, Gabonaise de Chimie), puis pendant plus de 4 ans à l'Agence Nationale de l'Aviation Civile. Arrivée en France pour mon Master 2, j'ai fait un stage chez Cesare Paris, puis une alternance chez Bouygues Telecom.",
+      "Ce parcours m'a donné quatre cordes à mon arc : le développement, le support aux utilisateurs, le test logiciel et la gestion de projet. Je candidate sur ces quatre types de postes."
     ],
     contact: {
-      text: "Ouverte à un poste en CDI, mobile partout en France, et à toute opportunité professionnelle où mon profil technique et gestion de projet peut faire la différence. Le plus simple pour échanger : un email ou un message LinkedIn.",
+      text: "Ouverte à un poste en CDI, mobile partout en France, et à toute opportunité professionnelle où mes compétences techniques, mon expérience du support et de la gestion de projet peuvent faire la différence. Le plus simple pour échanger : un email ou un message LinkedIn.",
       btnLinkedin: "LinkedIn"
     },
     badges: { verify: "Vérifier le badge" },
-    footNote: "Développeuse Full Stack · Testeuse QA · Chef de Projet",
+    footNote: "Développeuse Full Stack · Support IT · Testeuse QA · Cheffe de Projet",
     themeToggleLabel: "Changer de thème",
     langToggleLabel: "Switch to English"
   },
   en: {
-    nav: { profil: "About", competences: "Skills", projets: "Projects", experience: "Experience", contact: "Contact" },
+    nav: { profil: "About", domaines: "Roles", competences: "Skills", projets: "Projects", experience: "Experience", contact: "Contact" },
     hero: {
-      eyebrow: "Development · Software Quality · Project Management",
-      lede: "PHP/Symfony, Laravel, React and Java/Spring Boot on a daily basis, with real hands-on experience in software testing and project management during my Master's degree. A profile that spans several roles in the same chain, not a watered-down generalist.",
+      eyebrow: "Development · IT Support · Testing · Project Management",
+      lede: "Full stack developer with real hands-on experience in user support, testing and project management. Four roles in the same chain, from the workstation to production.",
       pillLocation: "France · open to relocation",
       pillStatus: "Open to full-time positions",
       btnEmail: "Send an email",
       btnLinkedin: "LinkedIn profile",
       btnGithub: "Code on GitHub"
     },
-    headings: { profil: "About", competences: "Toolkit", projets: "Projects", experience: "Experience", formation: "Education", badges: "Badges & certifications", extras: "Beyond the code", contact: "Contact" },
+    headings: { profil: "About", domaines: "Four roles, one chain", competences: "Toolkit", projets: "Projects", experience: "Experience", formation: "Education", badges: "Badges & certifications", extras: "Beyond the code", contact: "Contact" },
     profilParagraphs: [
-      "After a Professional Bachelor's degree in Programming Analysis from IAI in Gabon, I earned a Master's degree in IT Solutions Design and Development (Insta Paris). I've built my career on both sides of development: the code itself, and everything around it, from testing and specifications through to deployment.",
-      "In Gabon, I held several development and systems/network roles (CFAO Technology & Energy, Cyberschool Entrepreneuriat, Gabonaise de Chimie), before spending over 4 years as a developer at the Agence Nationale de l'Aviation Civile. I then came to France for my Master's degree, with an internship at Cesare Paris followed by a work-study contract at Bouygues Telecom.",
-      "My Master's degree also trained me in project management and software testing: I apply for development roles as well as QA Tester or Project Coordinator positions, three different ways of running the same production chain.",
-      "Outside of client work, I keep learning by doing: HopColis, the crowdshipping platform I co-founded for Gabon and Côte d'Ivoire, is where I test new technologies under real conditions."
+      "I hold a Master's degree in IT Solutions Design and Development (Insta Paris), after a Professional Bachelor's degree in Programming Analysis from IAI in Gabon.",
+      "In Gabon, I worked in development and in systems and networks (CFAO Technology & Energy, Cyberschool Entrepreneuriat, Gabonaise de Chimie), then for over 4 years at the Agence Nationale de l'Aviation Civile. I then came to France for my Master's degree, with an internship at Cesare Paris followed by a work-study contract at Bouygues Telecom.",
+      "This path gave me four strings to my bow: development, user support, software testing and project management. I apply for all four types of positions."
     ],
     contact: {
-      text: "Open to full-time positions, willing to relocate anywhere in France, and to any professional opportunity where my technical and project-management background can add value. The easiest way to reach me: email or a LinkedIn message.",
+      text: "Open to full-time positions, willing to relocate anywhere in France, and to any professional opportunity where my technical, support and project-management background can add value. The easiest way to reach me: email or a LinkedIn message.",
       btnLinkedin: "LinkedIn"
     },
     badges: { verify: "Verify badge" },
-    footNote: "Full Stack Developer · QA Tester · Project Manager",
+    footNote: "Full Stack Developer · IT Support · QA Tester · Project Manager",
     themeToggleLabel: "Toggle theme",
     langToggleLabel: "Passer en français"
   }
