@@ -208,9 +208,38 @@ function renderCertifications(certifications, lang, container) {
   });
 }
 
+var expFilter = "all";
+
+function renderFilters(lang) {
+  const container = document.getElementById("exp-filters");
+  if (!container) return;
+  container.innerHTML = "";
+  const items = [{ key: "all", label: lang === "fr" ? "Tout" : "All" }];
+  ["dev", "support", "test", "pm"].forEach(key => {
+    const dom = SITE_DATA.domaines.find(x => x.key === key);
+    items.push({ key: key, label: pick(dom.title, lang) });
+  });
+  items.forEach(item => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-btn" + (expFilter === item.key ? " is-active" : "");
+    btn.textContent = item.label;
+    btn.setAttribute("aria-pressed", expFilter === item.key ? "true" : "false");
+    btn.addEventListener("click", function () {
+      expFilter = item.key;
+      renderFilters(lang);
+      renderTimeline(SITE_DATA.experience, lang, document.getElementById("timeline"));
+    });
+    container.appendChild(btn);
+  });
+}
+
 function renderTimeline(experience, lang, container) {
   container.innerHTML = "";
   experience.forEach(job => {
+    const bullets = job.bullets.filter(b => expFilter === "all" || b.tag === expFilter);
+    if (!bullets.length) return;
+
     const li = document.createElement("li");
     li.className = "timeline-item";
 
@@ -234,9 +263,15 @@ function renderTimeline(experience, lang, container) {
     content.appendChild(org);
 
     const ul = document.createElement("ul");
-    job.bullets.forEach(bullet => {
+    bullets.forEach(bullet => {
       const bulletLi = document.createElement("li");
-      bulletLi.textContent = pick(bullet, lang);
+      if (bullet.tag && SITE_DATA.tags[bullet.tag]) {
+        const chip = document.createElement("span");
+        chip.className = "tag-chip tag-chip--" + bullet.tag;
+        chip.textContent = pick(SITE_DATA.tags[bullet.tag], lang);
+        bulletLi.appendChild(chip);
+      }
+      bulletLi.appendChild(document.createTextNode(pick(bullet, lang)));
       ul.appendChild(bulletLi);
     });
     content.appendChild(ul);

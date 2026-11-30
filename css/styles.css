@@ -199,3 +199,25 @@ body{ counter-reset:section; }
 .domaine-card__summary{ margin:0; color:var(--muted); font-size:0.95rem; }
 .domaine-card__points{ margin:6px 0 0; padding-left:18px; display:flex; flex-direction:column; gap:10px; color:var(--ink-soft); font-size:0.95rem; line-height:1.55; }
 .domaine-card__points li::marker{ color:var(--accent); }
+
+
+/* ---- Filtres d'expérience et étiquettes ---- */
+.filters{ display:flex; flex-wrap:wrap; gap:10px; margin:-12px 0 36px; }
+.filter-btn{ font-family:'IBM Plex Mono', monospace; font-size:0.8rem; padding:8px 14px; border-radius:999px; cursor:pointer;
+  border:1px solid var(--line); background:var(--paper); color:var(--muted); transition:color .2s ease, background-color .2s ease, border-color .2s ease; }
+.filter-btn:hover{ color:var(--ink); border-color:color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.filter-btn:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+.filter-btn.is-active{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+.tag-chip{ display:inline-block; margin-right:8px; padding:1px 7px; border-radius:5px; vertical-align:1px;
+  font-family:'IBM Plex Mono', monospace; font-size:0.68rem; font-weight:500; letter-spacing:0.04em; text-transform:uppercase;
+  background:var(--tag-bg); color:var(--muted); }
+.tag-chip--dev{ background:color-mix(in srgb, var(--accent) 14%, transparent); color:var(--accent); }
+.tag-chip--support{ background:var(--success-bg); color:var(--success); }
+.tag-chip--test{ background:color-mix(in srgb, #B7791F 16%, transparent); color:#8A5A12; }
+.tag-chip--pm{ background:color-mix(in srgb, #7C5CBF 14%, transparent); color:#5B3FA0; }
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .tag-chip--test{ color:#E3B561; }
+  :root:not([data-theme="light"]) .tag-chip--pm{ color:#B9A2F0; }
+}
+:root[data-theme="dark"] .tag-chip--test{ color:#E3B561; }
+:root[data-theme="dark"] .tag-chip--pm{ color:#B9A2F0; }

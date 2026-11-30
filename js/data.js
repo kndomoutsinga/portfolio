@@ -20,6 +20,7 @@ const SITE_DATA = {
   domaines: [
     {
       icon: "</>",
+      key: "dev",
       title: { fr: "Développement", en: "Development" },
       summary: {
         fr: "Des applications web métier, du besoin à la mise en production.",
@@ -33,40 +34,45 @@ const SITE_DATA = {
     },
     {
       icon: "IT",
+      key: "support",
       title: { fr: "Support IT", en: "IT Support" },
       summary: {
         fr: "Un poste et un utilisateur prêts à travailler, et qui le restent.",
         en: "A workstation and a user ready to work, and staying that way."
       },
       points: [
-        { fr: "Installation de postes et création des comptes", en: "Workstation setup and account creation" },
-        { fr: "Microsoft 365 et antivirus", en: "Microsoft 365 and antivirus" },
-        { fr: "Assistance aux utilisateurs et suivi des demandes", en: "User assistance and request tracking" }
+        { fr: "Support aux utilisateurs et suivi des tickets", en: "User support and ticket tracking" },
+        { fr: "Gestion du parc, installation de postes, Microsoft 365", en: "Device fleet management, workstation setup, Microsoft 365" },
+        { fr: "Comptes, antivirus, réseau de base, prise en main à distance", en: "Accounts, antivirus, basic networking, remote assistance" }
       ]
     },
     {
       icon: "QA",
+      key: "test",
       title: { fr: "Tests & qualité", en: "Testing & QA" },
       summary: {
         fr: "Vérifier avant la mise en production, avec des cas de test écrits.",
         en: "Verifying before go-live, with written test cases."
       },
       points: [
-        { fr: "Plans et cas de test avec Jira Xray", en: "Test plans and test cases with Jira Xray" },
-        { fr: "Tests d'API avec Postman", en: "API testing with Postman" },
-        { fr: "Recette fonctionnelle avant mise en ligne", en: "Functional acceptance testing before go-live" }
+        { fr: "Tests manuels, recette et non-régression", en: "Manual, acceptance and regression testing" },
+        { fr: "Tests d'API avec Postman, anomalies dans Jira Xray", en: "API testing with Postman, defects in Jira Xray" },
+        { fr: "Plans et cas de test rédigés dans Jira", en: "Test plans and test cases written in Jira" },
+        { fr: "Reporting qualité, tests en continu avec les développeurs", en: "Quality reporting, continuous testing alongside developers" }
       ]
     },
     {
       icon: "PM",
+      key: "pm",
       title: { fr: "Gestion de projet", en: "Project management" },
       summary: {
         fr: "Cadrer, planifier et tenir les délais, en agile comme en classique.",
         en: "Scoping, planning and meeting deadlines, in agile and traditional projects."
       },
       points: [
+        { fr: "Cadrage, spécifications, planning, comités de pilotage", en: "Scoping, specifications, planning, steering committees" },
+        { fr: "Scrum chez Bouygues Telecom : backlog, user stories, estimations", en: "Scrum at Bouygues Telecom: backlog, user stories, estimations" },
         { fr: "Pilotage d'un projet applicatif à l'ANAC", en: "Managing an application project at ANAC" },
-        { fr: "Scrum en feature team chez Bouygues Telecom", en: "Scrum in a feature team at Bouygues Telecom" },
         { fr: "Badges PMI : prédictif et agile", en: "PMI badges: predictive and agile" }
       ]
     }
@@ -173,28 +179,38 @@ const SITE_DATA = {
     }
   ],
 
+  // étiquettes affichées devant chaque ligne d'expérience, et boutons de filtre
+  tags: {
+    dev: { fr: "Dev", en: "Dev" },
+    support: { fr: "Support", en: "Support" },
+    test: { fr: "Test", en: "Test" },
+    pm: { fr: "Projet", en: "Project" }
+  },
+
   experience: [
     {
       date: "2024-2025",
       title: { fr: "Développeuse Full Stack (alternance)", en: "Full Stack Developer (work-study)" },
       org: "Bouygues Telecom, Meudon",
       bullets: [
-        {
+        { tag: "dev",
           fr: "Développement back-end (Java/Spring Boot, PHP/Symfony) et front-end (Vue.js) exposé via API REST, pour des applications métiers B2B en feature team.",
-          en: "Back-end (Java/Spring Boot, PHP/Symfony) and front-end (Vue.js) development exposed via REST API, for B2B business applications in a feature team."
-        },
-        {
-          fr: "Participation aux choix techniques avec les équipes Produit et Développement : priorisation, arbitrages et respect des délais de sprint.",
-          en: "Involved in technical decisions with the Product and Development teams: prioritization, trade-offs and keeping to sprint deadlines."
-        },
-        {
-          fr: "Équipe Scrum : dailies, revues, reporting d'avancement et documentation technique partagée.",
-          en: "Scrum team: daily stand-ups, reviews, progress reporting and shared technical documentation."
-        },
-        {
-          fr: "Tests des livrables avec Postman, Git/GitLab (Gitflow), CI/CD et Docker.",
-          en: "Deliverable testing with Postman, Git/GitLab (Gitflow), CI/CD and Docker."
-        }
+          en: "Back-end (Java/Spring Boot, PHP/Symfony) and front-end (Vue.js) development exposed via REST API, for B2B business applications in a feature team." },
+        { tag: "dev",
+          fr: "Git/GitLab (Gitflow), revues de code, intégration continue (CI/CD), Docker et contrôle de la qualité du code avec SonarQube.",
+          en: "Git/GitLab (Gitflow), code reviews, continuous integration (CI/CD), Docker and code quality checks with SonarQube." },
+        { tag: "pm",
+          fr: "Équipe Scrum avec Jira et Confluence : cérémonies agiles, estimations, suivi du backlog et rédaction de user stories.",
+          en: "Scrum team with Jira and Confluence: agile ceremonies, estimations, backlog tracking and user story writing." },
+        { tag: "pm",
+          fr: "Cadrage des besoins avec les auteurs des tickets : analyse d'impact, chiffrage, suivi des risques et des délais de sprint.",
+          en: "Requirements scoping with ticket authors: impact analysis, estimates, risk tracking and sprint deadlines." },
+        { tag: "test",
+          fr: "Tests d'API avec Postman, anomalies suivies dans Jira Xray, tests manuels, de non-régression et d'intégration avec le testeur de l'équipe.",
+          en: "API testing with Postman, defects tracked in Jira Xray, manual, regression and integration testing with the team's tester." },
+        { tag: "support",
+          fr: "Traitement des demandes via un outil de tickets : suivi, priorisation, clôture et reporting des délais.",
+          en: "Handling requests through a ticketing tool: tracking, prioritization, closing and deadline reporting." }
       ]
     },
     {
@@ -202,14 +218,15 @@ const SITE_DATA = {
       title: { fr: "Développeuse Web E-commerce (stage)", en: "E-commerce Web Developer (internship)" },
       org: "Cesare, Paris",
       bullets: [
-        {
+        { tag: "dev",
           fr: "Conception et développement du site e-commerce Kodamer sous WordPress (thèmes, Elementor), du cadrage des besoins à la mise en ligne.",
-          en: "Design and development of the Kodamer e-commerce site on WordPress (themes, Elementor), from requirements framing through to launch."
-        },
-        {
-          fr: "Recette fonctionnelle et optimisation des performances avant la mise en production.",
-          en: "Functional testing and performance optimization before going live."
-        }
+          en: "Design and development of the Kodamer e-commerce site on WordPress (themes, Elementor), from requirements framing through to launch." },
+        { tag: "pm",
+          fr: "Organisation en méthode Scrum avec Jira et Confluence : planning, cérémonies agiles, suivi de l'avancement.",
+          en: "Scrum organization with Jira and Confluence: planning, agile ceremonies, progress tracking." },
+        { tag: "test",
+          fr: "Recette fonctionnelle, tests sur plusieurs navigateurs et appareils mobiles, suivi des anomalies dans Jira, optimisation des performances avant la mise en production.",
+          en: "Functional testing, cross-browser and mobile testing, defect tracking in Jira, performance optimization before going live." }
       ]
     },
     {
@@ -217,30 +234,27 @@ const SITE_DATA = {
       title: { fr: "Développeuse Full Stack", en: "Full Stack Developer" },
       org: "ANAC (Agence Nationale de l'Aviation Civile), Gabon",
       bullets: [
-        {
+        { tag: "dev",
           fr: "Stage de 4 mois transformé en CDI : poste occupé pendant plus de 4 ans, avec une autonomie croissante.",
-          en: "4-month internship converted into a permanent position, held for over 4 years with growing autonomy."
-        },
-        {
+          en: "4-month internship converted into a permanent position, held for over 4 years with growing autonomy." },
+        { tag: "dev",
           fr: "Conception et développement de bout en bout de la plateforme ADNA (puis e-ADNA, ouverte aux opérateurs externes) : gestion des demandes et autorisations de circulation aérienne, en PHP/Symfony, JavaScript et MySQL/PostgreSQL.",
-          en: "End-to-end design and development of the ADNA platform (later e-ADNA, opened to external operators): management of air traffic requests and authorizations, in PHP/Symfony, JavaScript and MySQL/PostgreSQL."
-        },
-        {
+          en: "End-to-end design and development of the ADNA platform (later e-ADNA, opened to external operators): management of air traffic requests and authorizations, in PHP/Symfony, JavaScript and MySQL/PostgreSQL." },
+        { tag: "dev",
           fr: "10 types de documents, 13 types d'autorisations, deux interfaces, méthode MERISE et architecture trois-tiers. Les opérateurs aériens (Royal Air Maroc, Air France, Afrijet, etc.) déposent leurs demandes directement, sans ressaisie côté ANAC.",
-          en: "10 document types, 13 authorization types, two interfaces, MERISE method and three-tier architecture. Airline operators (Royal Air Maroc, Air France, Afrijet, and others) submit their requests directly, with no manual re-entry on the ANAC side."
-        },
-        {
-          fr: "Pilotage du projet au quotidien : planification, reporting auprès du responsable, priorisation des évolutions.",
-          en: "Day-to-day project management: planning, reporting to the manager, prioritizing enhancements."
-        },
-        {
-          fr: "Support aux utilisateurs internes : installation et paramétrage de postes, comptes, antivirus, Microsoft 365, suivi du parc et des demandes.",
-          en: "Support for internal users: workstation setup, accounts, antivirus, Microsoft 365, tracking of the device fleet and requests."
-        },
-        {
-          fr: "Maintenance corrective et évolutive en production, avec documentation technique et fonctionnelle.",
-          en: "Corrective and ongoing maintenance in production, with technical and functional documentation."
-        }
+          en: "10 document types, 13 authorization types, two interfaces, MERISE method and three-tier architecture. Airline operators (Royal Air Maroc, Air France, Afrijet, and others) submit their requests directly, with no manual re-entry on the ANAC side." },
+        { tag: "pm",
+          fr: "Pilotage du projet au quotidien : ateliers avec les utilisateurs, spécifications, planning (MS Project, Confluence), reporting auprès du responsable et priorisation des évolutions.",
+          en: "Day-to-day project management: workshops with users, specifications, planning (MS Project, Confluence), reporting to the manager and prioritizing enhancements." },
+        { tag: "support",
+          fr: "Support aux utilisateurs de l'agence : demandes et incidents suivis dans l'outil de tickets, gestion et inventaire du parc, diagnostic et réparation du matériel.",
+          en: "Support for the agency's users: requests and incidents tracked in the ticketing tool, device fleet management and inventory, hardware diagnosis and repair." },
+        { tag: "support",
+          fr: "Installation de postes neufs (comptes utilisateurs, antivirus, Windows et Linux), Microsoft 365, réseau de base et prise en main à distance.",
+          en: "Setting up new workstations (user accounts, antivirus, Windows and Linux), Microsoft 365, basic networking and remote assistance." },
+        { tag: "test",
+          fr: "Tests manuels, recette fonctionnelle et tests de non-régression ; tests d'API avec Postman, anomalies suivies dans Jira Xray.",
+          en: "Manual testing, functional acceptance and regression testing; API testing with Postman, defects tracked in Jira Xray." }
       ]
     },
     {
@@ -248,14 +262,21 @@ const SITE_DATA = {
       title: { fr: "Analyste programmeur (CDD)", en: "Programmer Analyst (fixed-term contract)" },
       org: "CFAO Technology & Energy, Gabon",
       bullets: [
-        {
-          fr: "Recueil des besoins et entretiens avec les utilisateurs, puis rédaction du cahier des charges d'une solution de gestion et de suivi des chèques fournisseurs.",
-          en: "Requirements gathering and user interviews, followed by writing the specifications for a supplier check management and tracking solution."
-        },
-        {
+        { tag: "pm",
+          fr: "Recueil des besoins, ateliers et entretiens avec les utilisateurs, puis rédaction du cahier des charges d'une solution de gestion et de suivi des chèques fournisseurs.",
+          en: "Requirements gathering, workshops and interviews with users, followed by writing the specifications for a supplier check management and tracking solution." },
+        { tag: "dev",
           fr: "Conception et développement de la solution (PHP, Laravel, PostgreSQL, JavaScript/AJAX).",
-          en: "Design and development of the solution (PHP, Laravel, PostgreSQL, JavaScript/AJAX)."
-        }
+          en: "Design and development of the solution (PHP, Laravel, PostgreSQL, JavaScript/AJAX)." },
+        { tag: "pm",
+          fr: "Suivi du planning, des jalons et du budget, documentation du projet, reportings et comités de pilotage.",
+          en: "Tracking of planning, milestones and budget, project documentation, reporting and steering committees." },
+        { tag: "support",
+          fr: "Support aux utilisateurs et gestion du parc : hotline, assistance sur site, installation de postes et de Microsoft 365, comptes utilisateurs, réseau, sauvegardes.",
+          en: "User support and device fleet management: hotline, on-site assistance, workstation and Microsoft 365 setup, user accounts, network, backups." },
+        { tag: "test",
+          fr: "Recette avec les utilisateurs et tests manuels, requêtes SQL de vérification des données.",
+          en: "User acceptance testing and manual testing, SQL queries to check data." }
       ]
     }
   ],
@@ -319,7 +340,7 @@ const UI_TEXT = {
       btnLinkedin: "Profil LinkedIn",
       btnGithub: "Code sur GitHub"
     },
-    headings: { profil: "Profil", domaines: "Quatre métiers, une même chaîne", competences: "Boîte à outils", projets: "Projets", experience: "Expérience", formation: "Formation", badges: "Badges & certifications", extras: "Au-delà du code", contact: "Contact" },
+    headings: { profil: "Profil", domaines: "Quatre métiers, une même chaîne", competences: "Boîte à outils", projets: "Projets", experience: "Expérience", filterAll: "Tout", formation: "Formation", badges: "Badges & certifications", extras: "Au-delà du code", contact: "Contact" },
     profilParagraphs: [
       "Diplômée d'un Master 2 en conception et développement de solutions informatiques (Insta Paris), après une licence professionnelle d'analyste programmeur à l'IAI, au Gabon.",
       "Au Gabon, j'ai travaillé en développement et en systèmes et réseaux (CFAO Technology & Energy, Cyberschool Entrepreneuriat, Gabonaise de Chimie), puis pendant plus de 4 ans à l'Agence Nationale de l'Aviation Civile. Arrivée en France pour mon Master 2, j'ai fait un stage chez Cesare Paris, puis une alternance chez Bouygues Telecom.",
