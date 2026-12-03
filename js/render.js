@@ -155,13 +155,15 @@ function renderProjects(projects, lang, container) {
     });
     body.appendChild(ul);
 
-    const a = document.createElement("a");
-    a.className = "project-link";
-    a.href = project.link.url;
-    a.target = "_blank";
-    a.rel = "noopener";
-    a.textContent = pick(project.link.label, lang) + " →";
-    body.appendChild(a);
+    if (project.link) {
+      const a = document.createElement("a");
+      a.className = "project-link";
+      a.href = project.link.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = pick(project.link.label, lang) + " →";
+      body.appendChild(a);
+    }
 
     article.appendChild(body);
     container.appendChild(article);

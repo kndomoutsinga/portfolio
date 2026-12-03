@@ -10,7 +10,7 @@ const SITE_DATA = {
   ],
 
   stats: [
-    { value: "4+", label: { fr: "ans d'expérience pro", en: "years of experience" } },
+    { value: "6+", label: { fr: "ans d'expérience pro", en: "years of experience" } },
     { value: "4", label: { fr: "métiers complémentaires", en: "complementary roles" } },
     { value: "40+", label: { fr: "technologies pratiquées", en: "technologies used" } },
     { value: "2", label: { fr: "pays : France & Gabon", en: "countries: France & Gabon" } }
@@ -104,6 +104,10 @@ const SITE_DATA = {
       tags: ["Jira Xray", "Postman", "Plans de test", "Recette fonctionnelle", "JUnit (notions)"]
     },
     {
+      title: { fr: "IA & automatisation", en: "AI & automation" },
+      tags: ["IA générative", "Prompt engineering", "API Claude, Gemini, Groq, Mistral", "RAG", "Agents IA", "MCP", "Ollama", "Node-RED", "Google Apps Script", "GitHub Copilot", "Claude Code", "Machine learning (notions)"]
+    },
+    {
       title: { fr: "Design & modélisation", en: "Design & modeling" },
       tags: ["Figma", "Photoshop", "Illustrator", "UML", "Merise"]
     },
@@ -133,11 +137,20 @@ const SITE_DATA = {
       name: "Job2Mail",
       status: { label: { fr: "Outil personnel", en: "Personal tool" }, variant: "tool" },
       description: {
-        fr: "Outil personnel d'automatisation de candidatures spontanées : recherche d'entreprises par zone et activité, recherche et enrichissement de contacts via API (Hunter.io, Apollo.io), génération de brouillons de mail personnalisés, détection des réponses par IMAP et relances automatiques. Chaque envoi reste validé manuellement avant de partir.",
-        en: "Personal tool automating spontaneous job applications: company search by area and industry, contact lookup and enrichment via API (Hunter.io, Apollo.io), personalized email draft generation, IMAP reply detection and automatic follow-ups. Every send stays manually reviewed before going out."
+        fr: "Outil personnel d'automatisation de candidatures spontanées : recherche d'entreprises par zone et activité, recherche et enrichissement de contacts via API (Hunter.io, Apollo.io), génération de brouillons de mail personnalisés, détection des réponses par IMAP et relances automatiques. Chaque envoi reste validé manuellement avant de partir. Plus de 100 entreprises analysées et plus de 20 mails personnalisés générés.",
+        en: "Personal tool automating spontaneous job applications: company search by area and industry, contact lookup and enrichment via API (Hunter.io, Apollo.io), personalized email draft generation, IMAP reply detection and automatic follow-ups. Every send stays manually reviewed before going out. More than 100 companies analyzed and more than 20 personalized emails generated."
       },
       tags: ["Python", "Flask", "SQLite", "API REST"],
       link: { url: "https://github.com/kndomoutsinga/Job2mail", label: { fr: "Code sur GitHub", en: "Code on GitHub" } }
+    },
+    {
+      name: "CVATS",
+      status: { label: { fr: "Outil personnel", en: "Personal tool" }, variant: "tool" },
+      description: {
+        fr: "Outil personnel qui adapte mon CV à chaque offre d'emploi : lecture de l'offre, choix des missions et des compétences à mettre en avant, génération du CV et de la lettre. Un catalogue de compétences vérifiées empêche d'écrire un fait faux, et plusieurs moteurs d'IA se relaient en cas de panne. Plus de 250 CV adaptés à des offres.",
+        en: "Personal tool that tailors my CV to each job offer: it reads the offer, picks the missions and skills to highlight, and generates the CV and cover letter. A catalog of verified skills prevents writing anything false, and several AI engines take over from one another if one fails. More than 250 CVs tailored to job offers."
+      },
+      tags: ["Python", "Flask", "Prompt engineering", "API d'IA"]
     },
     {
       name: "Suivi de candidatures",
@@ -194,14 +207,14 @@ const SITE_DATA = {
       org: "Bouygues Telecom, Meudon",
       bullets: [
         { tag: "dev",
-          fr: "Développement back-end (Java/Spring Boot, PHP/Symfony) et front-end (Vue.js) exposé via API REST, pour des applications métiers B2B en feature team.",
-          en: "Back-end (Java/Spring Boot, PHP/Symfony) and front-end (Vue.js) development exposed via REST API, for B2B business applications in a feature team." },
+          fr: "Développement back-end (Java/Spring Boot, PHP/Symfony) et front-end exposé via API REST : plus de 15 fonctionnalités livrées sur des applications métiers B2B utilisées par plus de 500 personnes, en feature team.",
+          en: "Back-end (Java/Spring Boot, PHP/Symfony) and front-end development exposed via REST API: more than 15 features delivered on B2B business applications used by more than 500 people, in a feature team." },
         { tag: "dev",
           fr: "Git/GitLab (Gitflow), revues de code, intégration continue (CI/CD), Docker et contrôle de la qualité du code avec SonarQube.",
           en: "Git/GitLab (Gitflow), code reviews, continuous integration (CI/CD), Docker and code quality checks with SonarQube." },
         { tag: "pm",
-          fr: "Équipe Scrum avec Jira et Confluence : cérémonies agiles, estimations, suivi du backlog et rédaction de user stories.",
-          en: "Scrum team with Jira and Confluence: agile ceremonies, estimations, backlog tracking and user story writing." },
+          fr: "Équipe Scrum avec Jira et Confluence, plus de 6 sprints : affinage du backlog, estimations en points, sprint reviews, rédaction de user stories. Plus de 60 tickets Jira traités (évolutions et anomalies), livrés dans les délais prévus.",
+          en: "Scrum team with Jira and Confluence, over 6 sprints: backlog refinement, point estimates, sprint reviews, user story writing. More than 60 Jira tickets handled (enhancements and defects), delivered on schedule." },
         { tag: "pm",
           fr: "Cadrage des besoins avec les auteurs des tickets : analyse d'impact, chiffrage, suivi des risques et des délais de sprint.",
           en: "Requirements scoping with ticket authors: impact analysis, estimates, risk tracking and sprint deadlines." },
@@ -219,14 +232,14 @@ const SITE_DATA = {
       org: "Cesare, Paris",
       bullets: [
         { tag: "dev",
-          fr: "Conception et développement du site e-commerce Kodamer sous WordPress (thèmes, Elementor), du cadrage des besoins à la mise en ligne.",
-          en: "Design and development of the Kodamer e-commerce site on WordPress (themes, Elementor), from requirements framing through to launch." },
+          fr: "Amélioration du site e-commerce Kodamer (WordPress, WooCommerce) en PHP et CSS : un catalogue de plus de 50 produits.",
+          en: "Improvement of the Kodamer e-commerce site (WordPress, WooCommerce) in PHP and CSS: a catalog of more than 50 products." },
         { tag: "pm",
           fr: "Organisation en méthode Scrum avec Jira et Confluence : planning, cérémonies agiles, suivi de l'avancement.",
           en: "Scrum organization with Jira and Confluence: planning, agile ceremonies, progress tracking." },
         { tag: "test",
-          fr: "Recette fonctionnelle, tests sur plusieurs navigateurs et appareils mobiles, suivi des anomalies dans Jira, optimisation des performances avant la mise en production.",
-          en: "Functional testing, cross-browser and mobile testing, defect tracking in Jira, performance optimization before going live." }
+          fr: "Recette fonctionnelle : plus de 5 scénarios du parcours d'achat vérifiés (carte bancaire, PayPal, paiement à la livraison), suivi des anomalies dans Jira.",
+          en: "Functional testing: more than 5 purchase-journey scenarios checked (card, PayPal, cash on delivery), defect tracking in Jira." }
       ]
     },
     {
@@ -241,8 +254,11 @@ const SITE_DATA = {
           fr: "Conception et développement de bout en bout de la plateforme ADNA (puis e-ADNA, ouverte aux opérateurs externes) : gestion des demandes et autorisations de circulation aérienne, en PHP/Symfony, JavaScript et MySQL/PostgreSQL.",
           en: "End-to-end design and development of the ADNA platform (later e-ADNA, opened to external operators): management of air traffic requests and authorizations, in PHP/Symfony, JavaScript and MySQL/PostgreSQL." },
         { tag: "dev",
-          fr: "10 types de documents, 13 types d'autorisations, deux interfaces, méthode MERISE et architecture trois-tiers. Les opérateurs aériens (Royal Air Maroc, Air France, Afrijet, etc.) déposent leurs demandes directement, sans ressaisie côté ANAC.",
-          en: "10 document types, 13 authorization types, two interfaces, MERISE method and three-tier architecture. Airline operators (Royal Air Maroc, Air France, Afrijet, and others) submit their requests directly, with no manual re-entry on the ANAC side." },
+          fr: "10 types de documents, 13 types d'autorisations, deux interfaces, méthode MERISE et architecture trois-tiers. Les opérateurs aériens (Royal Air Maroc, Air France, Afrijet, etc.) peuvent déposer leurs demandes en ligne.",
+          en: "10 document types, 13 authorization types, two interfaces, MERISE method and three-tier architecture. Airline operators (Royal Air Maroc, Air France, Afrijet, and others) can submit their requests online." },
+        { tag: "dev",
+          fr: "Remplacement du suivi sur dossiers papier et fichiers Excel : suivi de l'état de chaque demande, moins d'erreurs de saisie, traitement plus rapide, documents générés automatiquement et archivage numérique, pour plus de 50 demandes par mois.",
+          en: "Replacement of paper files and Excel sheets: status tracking for every request, fewer input errors, faster processing, automatically generated documents and digital archiving, for more than 50 requests a month." },
         { tag: "pm",
           fr: "Pilotage du projet au quotidien : ateliers avec les utilisateurs, spécifications, planning (MS Project, Confluence), reporting auprès du responsable et priorisation des évolutions.",
           en: "Day-to-day project management: workshops with users, specifications, planning (MS Project, Confluence), reporting to the manager and prioritizing enhancements." },
@@ -266,8 +282,11 @@ const SITE_DATA = {
           fr: "Recueil des besoins, ateliers et entretiens avec les utilisateurs, puis rédaction du cahier des charges d'une solution de gestion et de suivi des chèques fournisseurs.",
           en: "Requirements gathering, workshops and interviews with users, followed by writing the specifications for a supplier check management and tracking solution." },
         { tag: "dev",
-          fr: "Conception et développement de la solution (PHP, Laravel, PostgreSQL, JavaScript/AJAX).",
-          en: "Design and development of the solution (PHP, Laravel, PostgreSQL, JavaScript/AJAX)." },
+          fr: "Conception et développement de la solution (PHP, Laravel, MySQL, JavaScript/AJAX), en binôme, sur 4 mois : une application web qui remplace le suivi sur papier et Excel de plus de 50 chèques par mois.",
+          en: "Design and development of the solution (PHP, Laravel, MySQL, JavaScript/AJAX), in a pair, over 4 months: a web application replacing paper and Excel tracking of more than 50 checks a month." },
+        { tag: "dev",
+          fr: "Alertes par e-mail (échéance proche, chèque en retard, changement de statut, chèque non retiré) et statistiques de suivi par bénéficiaire, période, montant et statut.",
+          en: "E-mail alerts (due soon, overdue, status change, uncollected check) and tracking statistics by payee, period, amount and status." },
         { tag: "pm",
           fr: "Suivi du planning, des jalons et du budget, documentation du projet, reportings et comités de pilotage.",
           en: "Tracking of planning, milestones and budget, project documentation, reporting and steering committees." },
