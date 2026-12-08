@@ -115,6 +115,7 @@ function renderProjects(projects, lang, container) {
       const img = document.createElement("img");
       img.src = project.image;
       img.alt = "";
+      img.width = 640; img.height = 360;
       img.loading = "lazy";
       cover.appendChild(img);
     } else {
@@ -181,6 +182,7 @@ function renderCertifications(certifications, lang, container) {
       img.className = "badge-card__img";
       img.src = cert.image;
       img.alt = cert.name;
+      img.width = 62; img.height = 62;
       img.loading = "lazy";
       article.appendChild(img);
     }

@@ -1,4 +1,5 @@
 :root{
+  color-scheme:light dark;
   --paper:#EEF1F0;
   --paper-raised:#FFFFFF;
   --ink:#14181F;
@@ -183,7 +184,7 @@ body{ counter-reset:section; }
 .reveal-init{ opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease; }
 .reveal-init.revealed{ opacity:1; transform:translateY(0); }
 @media (max-width:640px){ .timeline-item{ grid-template-columns:1fr; } .timeline-date{ padding-top:0; } }
-@media (prefers-reduced-motion: reduce){ .role, .reveal-init, .btn, .toolkit-card, .project-card, .icon-btn{ transition:none; } }
+@media (prefers-reduced-motion: reduce){ .role, .reveal-init, .btn, .toolkit-card, .project-card, .icon-btn, .code-window, .project-cover img, .badge-card, .domaine-card, .filter-btn{ transition:none; } }
 
 
 /* ---- Quatre métiers ---- */
@@ -221,3 +222,17 @@ body{ counter-reset:section; }
 }
 :root[data-theme="dark"] .tag-chip--test{ color:#E3B561; }
 :root[data-theme="dark"] .tag-chip--pm{ color:#B9A2F0; }
+
+/* Lien d'evitement (accessibilite clavier) */
+.skip-link{ position:absolute; left:12px; top:-60px; z-index:50; padding:10px 14px; border-radius:8px;
+  background:var(--accent); color:var(--accent-ink); font-weight:500; text-decoration:none; }
+.skip-link:focus{ top:12px; }
+
+/* Telephone : barre du haut sur 2 lignes maximum (liens en defilement horizontal) */
+@media (max-width:640px){
+  nav.topbar .wrap{ padding-block:10px; row-gap:8px; }
+  .navlinks{ order:3; width:100%; flex-wrap:nowrap; overflow-x:auto; gap:18px; padding-bottom:4px;
+    scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+  .navlinks::-webkit-scrollbar{ display:none; }
+  .navlinks a{ white-space:nowrap; }
+}
