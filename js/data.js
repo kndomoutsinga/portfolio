@@ -134,6 +134,15 @@ const SITE_DATA = {
       link: { url: "https://beta.hopcolis.com", label: "beta.hopcolis.com" }
     },
     {
+      name: "ADNA / e-ADNA",
+      status: { label: { fr: "Projet en entreprise", en: "Company project" }, variant: "pro" },
+      description: {
+        fr: "La plateforme de l'ANAC (Gabon) pour les demandes et autorisations de circulation aérienne, que j'ai conçue et développée de bout en bout. Elle a remplacé les dossiers papier et les fichiers Excel, et les compagnies aériennes (Royal Air Maroc, Air France, Afrijet…) y déposent leurs demandes en ligne. Outil interne, le code n'est pas public.",
+        en: "ANAC's (Gabon) platform for air traffic requests and authorizations, which I designed and built end to end. It replaced paper files and Excel sheets, and airlines (Royal Air Maroc, Air France, Afrijet…) submit their requests online. Internal tool, the code is not public."
+      },
+      tags: ["PHP", "Symfony", "JavaScript", "MySQL", "PostgreSQL"]
+    },
+    {
       name: "Job2Mail",
       status: { label: { fr: "Outil personnel", en: "Personal tool" }, variant: "tool" },
       description: {
@@ -163,6 +172,26 @@ const SITE_DATA = {
       link: { url: "https://github.com/kndomoutsinga/suivi-candidatures-api", label: { fr: "Code sur GitHub", en: "Code on GitHub" } }
     },
     {
+      name: "Radar Emploi Dakar",
+      status: { label: { fr: "En ligne", en: "Live" }, variant: "live" },
+      description: {
+        fr: "Une page qui rassemble chaque jour des offres d'emploi au Sénégal. La mise à jour tourne toute seule avec GitHub Actions et le site est hébergé gratuitement sur GitHub Pages.",
+        en: "A page that gathers job offers in Senegal every day. Updates run on their own with GitHub Actions and the site is hosted for free on GitHub Pages."
+      },
+      tags: ["Python", "GitHub Actions", "GitHub Pages"],
+      link: { url: "https://kndomoutsinga.github.io/emplois-dakar/", label: { fr: "Voir le site", en: "Visit the site" } }
+    },
+    {
+      name: "Mes applis de révision",
+      status: { label: { fr: "En ligne", en: "Live" }, variant: "live" },
+      description: {
+        fr: "Deux applications que j'utilise moi-même : l'une pour apprendre l'anglais pas à pas, l'autre pour réviser les technologies du développement. Elles s'installent sur téléphone et tablette et marchent hors ligne.",
+        en: "Two apps I use myself: one to learn English step by step, the other to review development technologies. They install on phone and tablet and work offline."
+      },
+      tags: ["HTML", "CSS", "JavaScript"],
+      link: { url: "https://kndomoutsinga.github.io/mes-applis/", label: { fr: "Voir les applis", en: "Open the apps" } }
+    },
+    {
       name: "Cabalou.net",
       image: "img/cabalou.jpg",
       status: { label: { fr: "En ligne", en: "Live" }, variant: "live" },
@@ -172,6 +201,15 @@ const SITE_DATA = {
       },
       tags: ["JavaScript", "Next.js"],
       link: { url: "https://cabalou.net", label: "cabalou.net" }
+    },
+    {
+      name: "Tontines",
+      status: { label: { fr: "En construction", en: "In progress" }, variant: "wip" },
+      description: {
+        fr: "Une application pour suivre une tontine en toute transparence, pensée pour le Gabon et la diaspora : membres, ordre de passage, cotisations avec preuve de paiement Mobile Money et historique visible par tous. L'application suit l'argent sans jamais le faire passer par elle.",
+        en: "An app to track a tontine (rotating savings group) transparently, built for Gabon and its diaspora: members, payout order, contributions with Mobile Money proof of payment and a history everyone can see. The app tracks the money without ever handling it."
+      },
+      tags: ["Angular", "Symfony", "API Platform", "PostgreSQL", "Docker"]
     }
   ],
 
@@ -340,7 +378,7 @@ const SITE_DATA = {
   ],
 
   contact: {
-    email: "ndokapris@gmail.com",
+    email: "ndorekia@gmail.com",
     linkedin: "https://www.linkedin.com/in/kaprisky-r%C3%A9kia-ndo-moutsinga-b481ba175/",
     github: "https://github.com/kndomoutsinga"
   }
@@ -349,24 +387,24 @@ const SITE_DATA = {
 // tous les textes fixes de la page (nav, hero, titres de section...)
 const UI_TEXT = {
   fr: {
-    nav: { profil: "Profil", domaines: "Métiers", competences: "Compétences", projets: "Projets", experience: "Expérience", contact: "Contact" },
+    nav: { profil: "À propos", domaines: "Métiers", competences: "Compétences", projets: "Projets", experience: "Expérience", contact: "Contact" },
     hero: {
       eyebrow: "Développement · Support IT · Tests · Gestion de projet",
-      lede: "Développeuse full stack, avec une vraie pratique du support aux utilisateurs, du test et de la gestion de projet. Quatre métiers de la même chaîne, du poste de travail à la mise en production.",
+      lede: "Je construis des applications web utiles, du besoin jusqu'à la mise en production. Je pratique aussi le support aux utilisateurs, le test et la gestion de projet. Ce qui compte pour moi : un code clair que d'autres peuvent reprendre, des tests avant chaque livraison, et des utilisateurs qu'on écoute vraiment.",
       pillLocation: "France · mobile partout",
       pillStatus: "Ouverte à un poste en CDI",
       btnEmail: "Écrire un email",
       btnLinkedin: "Profil LinkedIn",
       btnGithub: "Code sur GitHub"
     },
-    headings: { profil: "Profil", domaines: "Quatre métiers, une même chaîne", competences: "Boîte à outils", projets: "Projets", experience: "Expérience", filterAll: "Tout", formation: "Formation", badges: "Badges & certifications", extras: "Au-delà du code", contact: "Contact" },
+    headings: { profil: "Qui suis-je ?", domaines: "Quatre métiers, une même chaîne", competences: "Boîte à outils", projets: "Projets", experience: "Expérience", filterAll: "Tout", formation: "Formation", badges: "Badges & certifications", extras: "Au-delà du code", contact: "Travaillons ensemble" },
     profilParagraphs: [
-      "Diplômée d'un Master 2 en conception et développement de solutions informatiques (Insta Paris), après une licence professionnelle d'analyste programmeur à l'IAI, au Gabon.",
-      "Au Gabon, j'ai travaillé en développement et en systèmes et réseaux (CFAO Technology & Energy, Cyberschool Entrepreneuriat, Gabonaise de Chimie), puis pendant plus de 4 ans à l'Agence Nationale de l'Aviation Civile. Arrivée en France pour mon Master 2, j'ai fait un stage chez Cesare Paris, puis une alternance chez Bouygues Telecom.",
-      "Ce parcours m'a donné quatre cordes à mon arc : le développement, le support aux utilisateurs, le test logiciel et la gestion de projet. Je candidate sur ces quatre types de postes."
+      "Ce qui me plaît dans ce métier, c'est de partir d'un vrai besoin, celui d'un agent, d'un client ou d'une équipe, et d'en faire un outil qu'on ouvre tous les jours sans y penser.",
+      "À l'ANAC, au Gabon, j'ai conçu ADNA, la plateforme qui a remplacé les dossiers papier pour les autorisations de circulation aérienne. J'ai mené ce projet des ateliers avec les utilisateurs jusqu'à la mise en production, puis je l'ai fait évoluer pendant plus de 4 ans. Chez Bouygues Telecom, en alternance, j'ai appris à livrer en équipe Scrum, sprint après sprint.",
+      "En dehors du travail, je code des outils pour mon propre quotidien : préparer mes candidatures, réviser l'anglais, rassembler des offres d'emploi. C'est souvent là que j'essaie ce que je viens d'apprendre."
     ],
     contact: {
-      text: "Ouverte à un poste en CDI, mobile partout en France, et à toute opportunité professionnelle où mes compétences techniques, mon expérience du support et de la gestion de projet peuvent faire la différence. Le plus simple pour échanger : un email ou un message LinkedIn.",
+      text: "Je cherche un poste en CDI, partout en France. Une offre, un projet ou simplement une question ? Écrivez-moi par email ou sur LinkedIn, je serai ravie d'en parler.",
       btnLinkedin: "LinkedIn"
     },
     badges: { verify: "Vérifier le badge" },
@@ -378,21 +416,21 @@ const UI_TEXT = {
     nav: { profil: "About", domaines: "Roles", competences: "Skills", projets: "Projects", experience: "Experience", contact: "Contact" },
     hero: {
       eyebrow: "Development · IT Support · Testing · Project Management",
-      lede: "Full stack developer with real hands-on experience in user support, testing and project management. Four roles in the same chain, from the workstation to production.",
+      lede: "I build useful web applications, from requirements to production. I also work in user support, testing and project management. What matters to me: clear code others can pick up, tests before every release, and users who are truly listened to.",
       pillLocation: "France · open to relocation",
       pillStatus: "Open to full-time positions",
       btnEmail: "Send an email",
       btnLinkedin: "LinkedIn profile",
       btnGithub: "Code on GitHub"
     },
-    headings: { profil: "About", domaines: "Four roles, one chain", competences: "Toolkit", projets: "Projects", experience: "Experience", formation: "Education", badges: "Badges & certifications", extras: "Beyond the code", contact: "Contact" },
+    headings: { profil: "Who am I?", domaines: "Four roles, one chain", competences: "Toolkit", projets: "Projects", experience: "Experience", formation: "Education", badges: "Badges & certifications", extras: "Beyond the code", contact: "Let's work together" },
     profilParagraphs: [
-      "I hold a Master's degree in IT Solutions Design and Development (Insta Paris), after a Professional Bachelor's degree in Programming Analysis from IAI in Gabon.",
-      "In Gabon, I worked in development and in systems and networks (CFAO Technology & Energy, Cyberschool Entrepreneuriat, Gabonaise de Chimie), then for over 4 years at the Agence Nationale de l'Aviation Civile. I then came to France for my Master's degree, with an internship at Cesare Paris followed by a work-study contract at Bouygues Telecom.",
-      "This path gave me four strings to my bow: development, user support, software testing and project management. I apply for all four types of positions."
+      "What I enjoy in this job is starting from a real need, an agent's, a client's or a team's, and turning it into a tool people open every day without thinking about it.",
+      "At ANAC, in Gabon, I designed ADNA, the platform that replaced paper files for air traffic authorizations. I led the project from user workshops to production, then kept improving it for over 4 years. At Bouygues Telecom, as a work-study developer, I learned to deliver in a Scrum team, sprint after sprint.",
+      "Outside work, I code tools for my own daily life: preparing my job applications, practicing English, gathering job offers. That is often where I try out what I have just learned."
     ],
     contact: {
-      text: "Open to full-time positions, willing to relocate anywhere in France, and to any professional opportunity where my technical, support and project-management background can add value. The easiest way to reach me: email or a LinkedIn message.",
+      text: "I am looking for a full-time position, anywhere in France. A job offer, a project or just a question? Write to me by email or on LinkedIn, I will be glad to talk.",
       btnLinkedin: "LinkedIn"
     },
     badges: { verify: "Verify badge" },
