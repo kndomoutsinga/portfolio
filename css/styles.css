@@ -143,6 +143,8 @@ body{ counter-reset:section; }
 .status{ font-family:'IBM Plex Mono', monospace; font-size:0.74rem; padding:4px 10px; border-radius:999px; white-space:nowrap; }
 .status--live{ background:var(--success-bg); color:var(--success); }
 .status--tool{ background:var(--tag-bg); color:var(--muted); }
+.status--pro{ background:color-mix(in srgb, var(--accent) 14%, transparent); color:var(--accent); }
+.status--wip{ background:transparent; color:var(--muted); border:1px dashed var(--muted); }
 .project-card p{ margin:0; color:var(--ink-soft); text-align:left; hyphens:manual; }
 .project-link{ font-size:0.9rem; font-weight:500; text-decoration:none; color:var(--accent); align-self:flex-start; border-bottom:1px solid transparent; margin-top:auto; }
 .project-link:hover, .project-link:focus-visible{ border-color:var(--accent); }
